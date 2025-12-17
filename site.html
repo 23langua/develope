@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site</title>
+    <link rel="stylesheet" href="site.css">
+    
+</head>
+<body>
+    <header>
+        <div>LANGUA</div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="showSection('home'); return false;">Home</a></li>
+                <li><a href="#" onclick="showSection('about'); return false;">reality</a></li>
+                <li><a href="#" onclick="showSection('contact'); return false;">story</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+        <div id="home" class="section active">
+            <div class="image-container">
+                <h2>Welcome Home</h2>
+                <img src="C:\Users\Administrator\Documents\My Web Sites\WebSite1\msweb-brand.png" >
+                <p>this is the site from which is to be hosted in github!</p>
+            </div>
+        </div>
+
+        <div id="about" class="section">
+            <img src="C:\Users\Administrator\Documents\My Web Sites\WebSite1\msweb-brand.png" >
+            <div class="image-container">
+                <h2>About Us</h2>
+                
+                <p>this is the  picture of something form snapshots, directed to github site.</p>
+            </div>
+        </div>
+
+        <div id="story" class="section">
+            <div class="image-container">
+                <h2>Contact Us</h2>
+                <img src="C:\Users\Administrator\Documents\My Web Sites\WebSite1\iis.png">
+                <p>this is  the story section from which a site is published and controled.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            document.getElementById(sectionId).classList.add('active');
+        }
+
+        // Show home section by default
+        showSection('home');
+    </script>
+</body>
+</html>
